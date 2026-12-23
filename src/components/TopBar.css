@@ -1,0 +1,201 @@
+
+/* =========================================
+   AKASH DIGITAL AGENCY - TOP BAR
+   Light Premium Lavender Theme
+========================================= */
+
+.agency-topbar {
+  width: 100%;
+  min-height: 46px;
+  background: linear-gradient(90deg, #f5f2ff 0%, #ffffff 50%, #f5f2ff 100%);
+  border-bottom: 1px solid #e9e3fa;
+  color: #30264a;
+  position: relative;
+  z-index: 1001;
+}
+
+.agency-topbar-inner {
+  width: min(1180px, calc(100% - 40px));
+  min-height: 46px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Social links */
+
+.agency-topbar-socials {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.agency-topbar-social {
+  width: 29px;
+  height: 29px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: #66528f;
+  background: #ffffff;
+  border: 1px solid #e9e2f7;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.agency-topbar-social:hover {
+  color: #ffffff;
+  background: #7047eb;
+  border-color: #7047eb;
+  transform: translateY(-2px);
+}
+
+.agency-topbar-social svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+/* Phone and contact */
+
+.agency-topbar-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.agency-topbar-phone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 31px;
+  padding: 5px 13px;
+  color: #5b3ac4;
+  background: #ffffff;
+  border: 1px solid #e5dcfb;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.agency-topbar-phone:hover {
+  color: #ffffff;
+  background: #7047eb;
+  border-color: #7047eb;
+  box-shadow: 0 4px 12px rgba(112, 71, 235, 0.16);
+}
+
+.agency-topbar-phone svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Focus accessibility */
+
+.agency-topbar a:focus-visible {
+  outline: 2px solid #7047eb;
+  outline-offset: 3px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .agency-topbar-inner {
+    width: calc(100% - 28px);
+    gap: 12px;
+  }
+
+  .agency-topbar-socials {
+    gap: 6px;
+  }
+
+  .agency-topbar-social {
+    width: 27px;
+    height: 27px;
+  }
+
+  .agency-topbar-phone {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .agency-topbar {
+    min-height: 42px;
+  }
+
+  .agency-topbar-inner {
+    min-height: 42px;
+    width: calc(100% - 22px);
+    gap: 8px;
+  }
+
+  .agency-topbar-socials {
+    gap: 5px;
+  }
+
+  .agency-topbar-social {
+    width: 25px;
+    height: 25px;
+    border-radius: 7px;
+  }
+
+  .agency-topbar-social svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .agency-topbar-phone {
+    min-height: 28px;
+    font-size: 10px;
+    padding: 4px 9px;
+    gap: 5px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 350px) {
+  .agency-topbar-inner {
+    width: calc(100% - 16px);
+  }
+
+  .agency-topbar-socials {
+    gap: 3px;
+  }
+
+  .agency-topbar-social {
+    width: 23px;
+    height: 23px;
+  }
+
+  .agency-topbar-phone {
+    font-size: 9px;
+    padding: 4px 7px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .agency-topbar *,
+  .agency-topbar *::before,
+  .agency-topbar *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
